@@ -25,7 +25,7 @@ import java.util.Base64;
 public class SecurityConfiguration {
     public static final MacAlgorithm JWT_ALGORITHM = MacAlgorithm.HS256;
 
-    private static final String[] PUBLIC_POST_ENDPOINTS = {"/auth/register", "/auth/login"};
+    private static final String[] PUBLIC_POST_ENDPOINTS = {"/user/register", "/auth/login", "/auth/refresh"};
     private static final String[] SWAGGER_ENDPOINTS = {"/swagger-ui.html", "/swagger-ui/**", "/v3/api-docs/**"};
 
     private final JwtAuthenticationEntryPoint authenticationEntryPoint;

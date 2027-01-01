@@ -17,6 +17,7 @@ spring:
 ldq:
   jwt:
     base64-secret: ${JWT_KEY}
-    time-token-expire : ${JWT_TIME_EXPIRED}
+    time-access-token-expire : ${JWT_TIME_EXPIRED}
+    time-refresh-token-expire : ${REFRESH_TIME_EXPIRED}
 server:
   port: 8081
