@@ -24,9 +24,11 @@ CREATE TABLE users (
 
 CREATE TABLE token_expired (
                                id         BIGINT GENERATED ALWAYS AS IDENTITY,
+                               user_id       BIGINT,
                                jti        VARCHAR(36) NOT NULL,
                                expired_at TIMESTAMPTZ NOT NULL,
                                CONSTRAINT pk_token_expired PRIMARY KEY (id),
+                               CONSTRAINT fk_token_user FOREIGN KEY     (user_id) REFERENCES users(id),
                                CONSTRAINT uq_token_expired_jti UNIQUE (jti)
 );
 
